@@ -1,0 +1,50 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Frozen Lake: Train 4x4 (Deterministic)",
+            "type": "python",
+            "request": "launch",
+            "program": "${fileDirname}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--mode", "train",
+                "--map-size", "4x4"
+            ]
+        },
+        {
+            "name": "Frozen Lake: Train 4x4 (Slippery)",
+            "type": "python",
+            "request": "launch",
+            "program": "${fileDirname}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--mode", "train",
+                "--map-size", "4x4",
+                "--slippery"
+            ]
+        },
+        {
+            "name": "Frozen Lake: Test Agent",
+            "type": "python",
+            "request": "launch",
+            "program": "${fileDirname}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--mode", "test",
+                "--map-size", "4x4",
+                "--no-visual"
+            ]
+        },
+        {
+            "name": "Frozen Lake: Plot Metrics",
+            "type": "python",
+            "request": "launch",
+            "program": "${fileDirname}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--mode", "plot"
+            ]
+        }
+    ]
+}
